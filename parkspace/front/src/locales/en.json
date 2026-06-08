@@ -1,0 +1,250 @@
+{
+  "common": { "loading": "Loading…", "error": "Error", "back": "Back" },
+
+  "auth": {
+    "signIn": "Sign In", "signUp": "Create Account",
+    "email": "Email", "password": "Password", "name": "Name",
+    "isOwner": "I'm a parking spot owner",
+    "forgotPassword": "Forgot password?",
+    "noAccount": "Don't have an account? Sign up",
+    "hasAccount": "Already have an account? Sign in",
+    "emailPlaceholder": "your@email.com",
+    "passwordPlaceholder": "At least 6 characters",
+    "namePlaceholder": "Your name",
+    "invalidCredentials": "Invalid credentials"
+  },
+
+  "login": {
+    "eyebrow": "ParkSpace · Astana",
+    "title": "Sign in",
+    "subtitle": "Private parking, anywhere in the capital.",
+    "signupTitle": "Create an account",
+    "signupSubtitle": "Two minutes — no calls, no barriers.",
+    "name": "Name",
+    "email": "Email",
+    "password": "Password",
+    "iAmOwner": "I have a spot to lease",
+    "submit": "Sign in",
+    "submitSignup": "Create account",
+    "toSignup": "No account — create one",
+    "toLogin": "Have an account — sign in",
+    "back": "Home",
+    "error": "Sign-in failed",
+    "invalidCredentials": "Invalid email or password",
+    "emailInUse": "This email is already registered"
+  },
+
+  "welcome": {
+    "eyebrow": "ParkSpace · Astana",
+    "title": "Park in Astana — no barriers, no markups.",
+    "lede": "Rent spots from owners by the hour, day, or month. Real courtyards and parkings of the capital — on the map, in a couple of clicks.",
+    "getStarted": "Get started",
+    "signIn": "Sign in",
+    "stats": { "spots": "spots", "rating": "rating", "booking": "to book" },
+    "feat": {
+      "location": { "title": "Close to you", "text": "Spots by homes, malls and business centers across Astana." },
+      "secure": { "title": "Secure", "text": "Guards, CCTV and verified owners." },
+      "fast": { "title": "Fast", "text": "Book in two minutes, entry code sent ahead of time." }
+    }
+  },
+
+  "profile": {
+    "title": "Profile",
+    "role": { "admin": "Admin", "owner": "Owner", "user": "User" },
+    "memberSince": "Member since",
+    "logout": "Sign out",
+    "delete": "Delete account",
+    "deleteConfirmTitle": "Delete account?",
+    "deleteConfirmText": "This action is irreversible. All your data — listings, bookings and reviews — will be permanently deleted.",
+    "deleteCancel": "Cancel",
+    "deleteConfirm": "Delete permanently"
+  },
+
+  "home": {
+    "nav": { "find": "Find a spot", "myBookings": "My bookings", "lease": "List a spot" },
+    "hero": {
+      "title": "Park anywhere in the capital.",
+      "lede": "Rent spots from owners by the hour, day, or month. No barriers, no markups."
+    },
+    "stats": { "spots": "spots", "avgRating": "avg rating", "avgBooking": "avg booking" },
+    "spotsOnline": "spots online",
+    "searchPlaceholder": "Where to — street, mall, district",
+    "filters": {
+      "title": "Filters",
+      "availableNow": "Available now",
+      "underBudget": "Under 300 ₸/hr",
+      "walkingDistance": "Walking distance",
+      "covered": "Covered",
+      "guarded": "Guarded",
+      "longTerm": "Long-term"
+    , "more": "more filters"
+    },
+    "priceRange": "Price",
+    "curated": "Curated for you",
+    "places": "places",
+    "onMap": "On the map",
+    "perHour": "₸/h",
+    "bookNow": "book",
+    "availableNowBadge": "Available",
+    "bookings": "Bookings",
+    "ownerDashboard": "Owner",
+    "viewMap": "Map",
+    "viewList": "List",
+    "applyFilters": "Apply",
+    "distance": "Distance",
+    "availability": "Availability",
+    "availableNow": "Now",
+    "customTime": "Custom time",
+    "km": "km",
+    "noSpots": "No parking spots found"
+  },
+
+  "spot": {
+    "crumb": { "home": "Find a spot" },
+    "save": "Save",
+    "morePhotos": "photos",
+    "date": "Date",
+    "duration": "Duration",
+    "from": "From",
+    "to": "To",
+    "hours": "h",
+    "fee": "Service fee",
+    "total": "Total",
+    "bookNow": "Book now",
+    "contactOwner": "Contact owner",
+    "reviews": "reviews",
+    "feat": { "type": "Type", "height": "Height", "security": "Security", "entry": "Entry" },
+    "aboutTitle": "About this spot",
+    "rulesTitle": "Rules",
+    "reviewsTitle": "Reviews",
+    "ownerName": "Owner",
+    "ownerSub": "On ParkSpace · many spots",
+    "ownerProfile": "Owner profile",
+    "ownerContact": "Contact",
+    "bookingError": "Booking failed. Please try again.",
+    "messageSent": "Message sent to the owner.",
+    "messageSentReply": "Message sent. The owner will reply soon.",
+    "messagePlaceholder": "Write a message to the owner...",
+    "send": "Send",
+    "leaveReview": "Leave a review",
+    "reviewPlaceholder": "Share your experience with this spot...",
+    "submitReview": "Post review",
+    "noReviews": "No reviews yet. Be the first!",
+    "newOwner": "New owner",
+    "profile": {
+      "spots": "spots",
+      "completed": "completed bookings",
+      "responseRate": "response rate",
+      "responseTime": "response time",
+      "min": "min",
+      "memberSince": "Member since",
+      "verified": "Identity verified"
+    },
+    "sampleDate1": "2 weeks ago",
+    "sampleDate2": "1 month ago"
+  },
+
+  "spotDetails": {
+    "owner": "Owner", "startTime": "Start time", "duration": "Duration",
+    "hours": "h", "total": "Total", "book": "Book Now",
+    "description": "Description", "rules": "Rules", "perHour": "₸/h",
+    "notFound": "Spot not found", "backToHome": "Back to Home"
+  },
+
+  "booking": {
+    "confirmation": {
+      "eyebrow": "Booking confirmed",
+      "title": "All set.",
+      "lede": "The owner has been notified. Your entry code will arrive one hour before start.",
+      "spot": "Spot",
+      "duration": "Duration",
+      "total": "Total",
+      "code": "Entry code",
+      "openMap": "Open in Maps",
+      "myBookings": "My bookings"
+    }
+  },
+
+  "bookingConfirmation": {
+    "title": "Payment", "summary": "Booking Summary",
+    "paymentMethod": "Payment Method", "card": "Card", "applePay": "Apple Pay",
+    "cardNumber": "Card number", "expiry": "MM/YY", "cvc": "CVC",
+    "back": "Back", "confirm": "Pay", "processing": "Processing...",
+    "successTitle": "Payment successful!", "successSubtitle": "Booking confirmed",
+    "viewBookings": "My Bookings",
+    "cardDetails": "Card Details",
+    "demoNote": "This is a demo. Use any card number for testing.",
+    "away": "away",
+    "secureNote": "Your payment information is secure and encrypted"
+  },
+
+  "owner": {
+    "eyebrow": "Owner dashboard · May 2026",
+    "greeting": "Hello, {{name}}.",
+    "sub": "You have {{count}} spots.",
+    "export": "Export",
+    "addSpot": "Add spot",
+    "metric": { "revenue": "Revenue · month", "bookings": "Bookings · month", "occupancy": "Occupancy", "rating": "Rating" },
+    "chart": { "title": "Revenue by day" },
+    "top": { "title": "Top spots", "by": "by revenue" },
+    "spots": { "title": "Spots", "sortHint": "sort: occupancy ↓" },
+    "col": { "price": "Price", "occupancy": "Occupancy", "month": "Month", "active": "active", "hidden": "hidden" }
+  },
+
+  "ownerDashboard": {
+    "title": "Owner Dashboard", "monthlyEarnings": "Monthly Earnings",
+    "yourSpots": "Your Spots", "addSpot": "Add Spot",
+    "edit": "Edit", "viewBookings": "Bookings",
+    "recentBookings": "Recent Bookings",
+    "active": "Active", "paused": "Paused", "perHour": "₸/h",
+    "upcomingBookings": "upcoming"
+  },
+
+  "addSpot": {
+    "eyebrow": "List a spot",
+    "title": "New spot",
+    "section": { "address": "Address and coordinates", "price": "Price", "description": "Description" },
+    "field": { "address": "Address", "lat": "Latitude", "lng": "Longitude", "pricePerHour": "Price per hour, ₸", "description": "What's important to know", "type": "Parking type" },
+    "preview": "Card preview",
+    "previewAddress": "Enter address —",
+    "cancel": "Cancel",
+    "publish": "Publish",
+    "addressLabel": "Address",
+    "addressPlaceholder": "Enter address...",
+    "priceLabel": "Price (₸/h)",
+    "pricePlaceholder": "500",
+    "availability": "Schedule",
+    "days": { "mon": "Mon", "tue": "Tue", "wed": "Wed", "thu": "Thu", "fri": "Fri", "sat": "Sat", "sun": "Sun" },
+    "photos": "Photos",
+    "uploadPhoto": "Upload Photo",
+    "pricing": "Pricing",
+    "availableDays": "Available Days",
+    "startTime": "Start Time",
+    "endTime": "End Time",
+    "mapPreview": "Map preview",
+    "save": "Save Spot"
+  },
+
+  "bookings": {
+    "eyebrow": "Profile",
+    "title": "My bookings",
+    "completed": "completed",
+    "upcoming": "upcoming",
+    "tab": { "upcoming": "Upcoming", "completed": "Completed", "cancelled": "Cancelled" },
+    "status": { "confirmed": "Confirmed", "completed": "Completed", "cancelled": "Cancelled" },
+    "details": "Details",
+    "empty": "Empty. Find a spot and book it."
+  },
+
+  "bookingHistory": {
+    "title": "My Bookings", "upcoming": "Upcoming", "past": "Past",
+    "cancel": "Cancel", "viewDetails": "View Details",
+    "leaveReview": "Leave a Review", "bookAgain": "Book Again",
+    "emptyUpcoming": "No upcoming bookings",
+    "emptyUpcomingHint": "Find a parking spot and make your first booking",
+    "emptyPast": "No past bookings",
+    "emptyPastHint": "Your completed and cancelled bookings will appear here",
+    "findParking": "Find Parking",
+    "status": { "confirmed": "Confirmed", "completed": "Completed", "cancelled": "Cancelled" }
+  }
+}

@@ -1,0 +1,250 @@
+{
+  "common": { "loading": "Загрузка…", "error": "Ошибка", "back": "Назад" },
+
+  "auth": {
+    "signIn": "Войти", "signUp": "Создать аккаунт",
+    "email": "Email", "password": "Пароль", "name": "Имя",
+    "isOwner": "Я владелец парковки",
+    "forgotPassword": "Забыли пароль?",
+    "noAccount": "Нет аккаунта? Зарегистрироваться",
+    "hasAccount": "Уже есть аккаунт? Войти",
+    "emailPlaceholder": "your@email.com",
+    "passwordPlaceholder": "Минимум 6 символов",
+    "namePlaceholder": "Ваше имя",
+    "invalidCredentials": "Неверные данные"
+  },
+
+  "login": {
+    "eyebrow": "ParkSpace · Astana",
+    "title": "Войдите в аккаунт",
+    "subtitle": "Парковки от владельцев по всей столице.",
+    "signupTitle": "Создать аккаунт",
+    "signupSubtitle": "За пару минут — без обзвонов и шлагбаумов.",
+    "name": "Имя",
+    "email": "Email",
+    "password": "Пароль",
+    "iAmOwner": "У меня есть место для сдачи",
+    "submit": "Войти",
+    "submitSignup": "Создать аккаунт",
+    "toSignup": "Нет аккаунта — создать",
+    "toLogin": "Уже есть аккаунт — войти",
+    "back": "На главную",
+    "error": "Не получилось войти",
+    "invalidCredentials": "Неверный email или пароль",
+    "emailInUse": "Этот email уже зарегистрирован"
+  },
+
+  "welcome": {
+    "eyebrow": "ParkSpace · Astana",
+    "title": "Парковка в Астане — без шлагбаумов и переплат.",
+    "lede": "Арендуйте места у владельцев на час, день или регулярно. Реальные дворы и паркинги столицы — на карте и в пару кликов.",
+    "getStarted": "Начать",
+    "signIn": "Войти",
+    "stats": { "spots": "мест", "rating": "рейтинг", "booking": "на бронь" },
+    "feat": {
+      "location": { "title": "Рядом с целью", "text": "Места у домов, ТРЦ и бизнес-центров по всей Астане." },
+      "secure": { "title": "Безопасно", "text": "Охрана, видеонаблюдение и проверенные владельцы." },
+      "fast": { "title": "Быстро", "text": "Бронирование за пару минут, код для въезда — заранее." }
+    }
+  },
+
+  "profile": {
+    "title": "Профиль",
+    "role": { "admin": "Админ", "owner": "Владелец", "user": "Пользователь" },
+    "memberSince": "С нами с",
+    "logout": "Выйти",
+    "delete": "Удалить аккаунт",
+    "deleteConfirmTitle": "Удалить аккаунт?",
+    "deleteConfirmText": "Это действие необратимо. Все ваши данные — объявления, брони и отзывы — будут удалены навсегда.",
+    "deleteCancel": "Отмена",
+    "deleteConfirm": "Удалить навсегда"
+  },
+
+  "home": {
+    "nav": { "find": "Найти место", "myBookings": "Мои брони", "lease": "Сдать парковку" },
+    "hero": {
+      "title": "Парковка в Астане — за пару минут.",
+      "lede": "Аренда мест от владельцев на час, день или регулярно. Без шлагбаумов и переплат."
+    },
+    "stats": { "spots": "мест", "avgRating": "средний рейтинг", "avgBooking": "средняя бронь" },
+    "spotsOnline": "мест доступно",
+    "searchPlaceholder": "Куда едем — улица, ТРЦ, район",
+    "filters": {
+      "title": "Фильтры",
+      "availableNow": "Доступно сейчас",
+      "underBudget": "До 300 ₸/час",
+      "walkingDistance": "В пешей доступности",
+      "covered": "Крытая",
+      "guarded": "С охраной",
+      "longTerm": "Длительная аренда",
+      "more": "ещё фильтры"
+    },
+    "priceRange": "Цена",
+    "curated": "Подобрано для тебя",
+    "places": "мест",
+    "onMap": "На карте",
+    "perHour": "₸/ч",
+    "bookNow": "забронировать",
+    "availableNowBadge": "Доступно",
+    "bookings": "Брони",
+    "ownerDashboard": "Кабинет",
+    "viewMap": "Карта",
+    "viewList": "Список",
+    "applyFilters": "Применить",
+    "distance": "Расстояние",
+    "availability": "Доступность",
+    "availableNow": "Сейчас",
+    "customTime": "Указать",
+    "km": "км",
+    "noSpots": "Парковки не найдены"
+  },
+
+  "spot": {
+    "crumb": { "home": "Найти место" },
+    "save": "В избранное",
+    "morePhotos": "фото",
+    "date": "Дата",
+    "duration": "Длительность",
+    "from": "С",
+    "to": "До",
+    "hours": "ч",
+    "fee": "Сервисный сбор",
+    "total": "Итого",
+    "bookNow": "Забронировать",
+    "contactOwner": "Связаться с владельцем",
+    "reviews": "отзыв.",
+    "feat": { "type": "Тип", "height": "Высота", "security": "Охрана", "entry": "Вход" },
+    "aboutTitle": "Об этом месте",
+    "rulesTitle": "Правила",
+    "reviewsTitle": "Отзывы",
+    "ownerName": "Владелец",
+    "ownerSub": "На ParkSpace · много мест",
+    "ownerProfile": "Профиль владельца",
+    "ownerContact": "Связаться",
+    "bookingError": "Ошибка при бронировании. Попробуйте ещё раз.",
+    "messageSent": "Сообщение отправлено владельцу.",
+    "messageSentReply": "Сообщение отправлено. Владелец скоро ответит.",
+    "messagePlaceholder": "Напишите сообщение владельцу...",
+    "send": "Отправить",
+    "leaveReview": "Оставить отзыв",
+    "reviewPlaceholder": "Поделитесь впечатлением о парковке...",
+    "submitReview": "Опубликовать отзыв",
+    "noReviews": "Пока нет отзывов. Будьте первым!",
+    "newOwner": "Новый владелец",
+    "profile": {
+      "spots": "объектов",
+      "completed": "завершённых броней",
+      "responseRate": "отвечает",
+      "responseTime": "время ответа",
+      "min": "мин",
+      "memberSince": "С нами с",
+      "verified": "Личность подтверждена"
+    },
+    "sampleDate1": "2 недели назад",
+    "sampleDate2": "месяц назад"
+  },
+
+  "spotDetails": {
+    "owner": "Владелец", "startTime": "Начало", "duration": "Длительность",
+    "hours": "ч", "total": "Итого", "book": "Забронировать",
+    "description": "Описание", "rules": "Правила", "perHour": "тг/ч",
+    "notFound": "Парковка не найдена", "backToHome": "На главную"
+  },
+
+  "booking": {
+    "confirmation": {
+      "eyebrow": "Бронирование подтверждено",
+      "title": "Готово.",
+      "lede": "Владелец получил уведомление. Код для въезда придёт за час до начала.",
+      "spot": "Место",
+      "duration": "Длительность",
+      "total": "Сумма",
+      "code": "Код доступа",
+      "openMap": "Открыть в Картах",
+      "myBookings": "Мои брони"
+    }
+  },
+
+  "bookingConfirmation": {
+    "title": "Оплата", "summary": "Детали бронирования",
+    "paymentMethod": "Способ оплаты", "card": "Карта", "applePay": "Apple Pay",
+    "cardNumber": "Номер карты", "expiry": "ММ/ГГ", "cvc": "CVC",
+    "back": "Назад", "confirm": "Оплатить", "processing": "Обработка...",
+    "successTitle": "Оплата прошла!", "successSubtitle": "Бронирование подтверждено",
+    "viewBookings": "Мои бронирования",
+    "cardDetails": "Данные карты",
+    "demoNote": "Это демо. Введите любой номер карты для тестирования.",
+    "away": "от вас",
+    "secureNote": "Ваши платёжные данные защищены и зашифрованы"
+  },
+
+  "owner": {
+    "eyebrow": "Кабинет владельца · май 2026",
+    "greeting": "Здравствуй, {{name}}.",
+    "sub": "У тебя {{count}} объектов.",
+    "export": "Экспорт",
+    "addSpot": "Добавить место",
+    "metric": { "revenue": "Выручка · месяц", "bookings": "Брони · месяц", "occupancy": "Загрузка", "rating": "Рейтинг" },
+    "chart": { "title": "Выручка по дням" },
+    "top": { "title": "Топ мест", "by": "по выручке" },
+    "spots": { "title": "Объекты", "sortHint": "сортировка: загрузка ↓" },
+    "col": { "price": "Цена", "occupancy": "Загрузка", "month": "Месяц", "active": "активно", "hidden": "скрыто" }
+  },
+
+  "ownerDashboard": {
+    "title": "Панель владельца", "monthlyEarnings": "Доход за месяц",
+    "yourSpots": "Ваши парковки", "addSpot": "Добавить",
+    "edit": "Редактировать", "viewBookings": "Бронирования",
+    "recentBookings": "Последние бронирования",
+    "active": "Активна", "paused": "Пауза", "perHour": "тг/ч",
+    "upcomingBookings": "предстоящих"
+  },
+
+  "addSpot": {
+    "eyebrow": "Сдать парковку",
+    "title": "Новое место",
+    "section": { "address": "Адрес и координаты", "price": "Цена", "description": "Описание" },
+    "field": { "address": "Адрес", "lat": "Широта", "lng": "Долгота", "pricePerHour": "Цена в час, ₸", "description": "Что важно знать", "type": "Тип парковки" },
+    "preview": "Предпросмотр карточки",
+    "previewAddress": "Введи адрес —",
+    "cancel": "Отмена",
+    "publish": "Опубликовать",
+    "addressLabel": "Адрес",
+    "addressPlaceholder": "Введите адрес...",
+    "priceLabel": "Цена (тг/ч)",
+    "pricePlaceholder": "500",
+    "availability": "Расписание",
+    "days": { "mon": "Пн", "tue": "Вт", "wed": "Ср", "thu": "Чт", "fri": "Пт", "sat": "Сб", "sun": "Вс" },
+    "photos": "Фотографии",
+    "uploadPhoto": "Загрузить фото",
+    "pricing": "Стоимость",
+    "availableDays": "Рабочие дни",
+    "startTime": "Начало работы",
+    "endTime": "Конец работы",
+    "mapPreview": "Просмотр на карте",
+    "save": "Сохранить"
+  },
+
+  "bookings": {
+    "eyebrow": "Профиль",
+    "title": "Мои брони",
+    "completed": "завершённых",
+    "upcoming": "предстоящих",
+    "tab": { "upcoming": "Предстоящие", "completed": "Завершённые", "cancelled": "Отменённые" },
+    "status": { "confirmed": "Подтверждено", "completed": "Завершено", "cancelled": "Отменено" },
+    "details": "Подробнее",
+    "empty": "Пусто. Найди место и забронируй."
+  },
+
+  "bookingHistory": {
+    "title": "Мои бронирования", "upcoming": "Предстоящие", "past": "Прошедшие",
+    "cancel": "Отменить", "viewDetails": "Подробнее",
+    "leaveReview": "Оставить отзыв", "bookAgain": "Снова",
+    "emptyUpcoming": "Нет предстоящих бронирований",
+    "emptyUpcomingHint": "Найдите парковку и сделайте первое бронирование",
+    "emptyPast": "Нет прошедших бронирований",
+    "emptyPastHint": "Завершённые и отменённые бронирования появятся здесь",
+    "findParking": "Найти парковку",
+    "status": { "confirmed": "Подтверждено", "completed": "Завершено", "cancelled": "Отменено" }
+  }
+}

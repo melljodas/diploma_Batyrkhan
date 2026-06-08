@@ -1,0 +1,250 @@
+{
+  "common": { "loading": "Жүктелуде…", "error": "Қате", "back": "Артқа" },
+
+  "auth": {
+    "signIn": "Кіру", "signUp": "Тіркелу",
+    "email": "Email", "password": "Құпия сөз", "name": "Аты",
+    "isOwner": "Мен паркинг иесімін",
+    "forgotPassword": "Құпия сөзді ұмыттыңыз ба?",
+    "noAccount": "Аккаунт жоқ па? Тіркелу",
+    "hasAccount": "Аккаунт бар ма? Кіру",
+    "emailPlaceholder": "your@email.com",
+    "passwordPlaceholder": "Кемінде 6 таңба",
+    "namePlaceholder": "Атыңыз",
+    "invalidCredentials": "Жарамсыз деректер"
+  },
+
+  "login": {
+    "eyebrow": "ParkSpace · Астана",
+    "title": "Аккаунтқа кіру",
+    "subtitle": "Астана бойынша иелерден жалға беретін паркингтер.",
+    "signupTitle": "Аккаунт құру",
+    "signupSubtitle": "Бір-екі минут — қоңыраусыз және шлагбаумсыз.",
+    "name": "Аты",
+    "email": "Email",
+    "password": "Құпия сөз",
+    "iAmOwner": "Менің жалға беретін орным бар",
+    "submit": "Кіру",
+    "submitSignup": "Аккаунт құру",
+    "toSignup": "Аккаунт жоқ — құру",
+    "toLogin": "Аккаунт бар — кіру",
+    "back": "Басты бетке",
+    "error": "Кіру сәтсіз",
+    "invalidCredentials": "Email немесе құпия сөз қате",
+    "emailInUse": "Бұл email тіркелген"
+  },
+
+  "welcome": {
+    "eyebrow": "ParkSpace · Астана",
+    "title": "Астанада паркинг — шлагбаумсыз, артық төлемсіз.",
+    "lede": "Иелерден сағатпен, күнмен немесе тұрақты түрде орын жалға алыңыз. Қаланың нақты аулалары мен паркингтері — картада, бірнеше басу арқылы.",
+    "getStarted": "Бастау",
+    "signIn": "Кіру",
+    "stats": { "spots": "орын", "rating": "рейтинг", "booking": "бронға" },
+    "feat": {
+      "location": { "title": "Мақсатқа жақын", "text": "Астана бойынша үйлер, ТРЦ және бизнес-орталықтар жанындағы орындар." },
+      "secure": { "title": "Қауіпсіз", "text": "Күзет, бейнебақылау және тексерілген иелер." },
+      "fast": { "title": "Жылдам", "text": "Бірнеше минутта брондау, кіру коды алдын ала жіберіледі." }
+    }
+  },
+
+  "profile": {
+    "title": "Профиль",
+    "role": { "admin": "Әкімші", "owner": "Иесі", "user": "Қолданушы" },
+    "memberSince": "Бізбен бірге",
+    "logout": "Шығу",
+    "delete": "Аккаунтты жою",
+    "deleteConfirmTitle": "Аккаунтты жою керек пе?",
+    "deleteConfirmText": "Бұл әрекет қайтарылмайды. Барлық деректеріңіз — хабарландырулар, брондар және пікірлер — біржола жойылады.",
+    "deleteCancel": "Болдырмау",
+    "deleteConfirm": "Біржола жою"
+  },
+
+  "home": {
+    "nav": { "find": "Орын табу", "myBookings": "Менің брондарым", "lease": "Орын жалға беру" },
+    "hero": {
+      "title": "Астанада қай жерде болсаңыз да паркинг.",
+      "lede": "Иелерден сағатпен, күнмен немесе тұрақты түрде жалға алу. Шлагбаумсыз, артық төлемсіз."
+    },
+    "stats": { "spots": "орын", "avgRating": "орташа рейтинг", "avgBooking": "орташа бронь" },
+    "spotsOnline": "орын қолжетімді",
+    "searchPlaceholder": "Қайда барамыз — көше, ТРЦ, аудан",
+    "filters": {
+      "title": "Сүзгілер",
+      "availableNow": "Қазір қолжетімді",
+      "underBudget": "300 ₸/сағ дейін",
+      "walkingDistance": "Жаяу жетуге болатын",
+      "covered": "Жабық",
+      "guarded": "Күзетті",
+      "longTerm": "Ұзақ мерзімді",
+      "more": "тағы сүзгілер"
+    },
+    "priceRange": "Бағасы",
+    "curated": "Сіз үшін таңдалған",
+    "places": "орын",
+    "onMap": "Картада",
+    "perHour": "₸/сағ",
+    "bookNow": "брондау",
+    "availableNowBadge": "Қолжетімді",
+    "bookings": "Брондар",
+    "ownerDashboard": "Иесі",
+    "viewMap": "Карта",
+    "viewList": "Тізім",
+    "applyFilters": "Қолдану",
+    "distance": "Қашықтық",
+    "availability": "Қолжетімділік",
+    "availableNow": "Қазір",
+    "customTime": "Уақыт таңдау",
+    "km": "км",
+    "noSpots": "Орындар табылмады"
+  },
+
+  "spot": {
+    "crumb": { "home": "Орын табу" },
+    "save": "Сақтау",
+    "morePhotos": "сурет",
+    "date": "Күні",
+    "duration": "Ұзақтығы",
+    "from": "Бастап",
+    "to": "Дейін",
+    "hours": "сағ",
+    "fee": "Қызмет ақысы",
+    "total": "Барлығы",
+    "bookNow": "Брондау",
+    "contactOwner": "Иесімен байланысу",
+    "reviews": "пікір",
+    "feat": { "type": "Түрі", "height": "Биіктігі", "security": "Күзет", "entry": "Кіру" },
+    "aboutTitle": "Осы орын туралы",
+    "rulesTitle": "Ережелер",
+    "reviewsTitle": "Пікірлер",
+    "ownerName": "Иесі",
+    "ownerSub": "ParkSpace-та · көп орын бар",
+    "ownerProfile": "Иесінің профилі",
+    "ownerContact": "Байланысу",
+    "bookingError": "Брондау қатесі. Қайталап көріңіз.",
+    "messageSent": "Хабарлама иесіне жіберілді.",
+    "messageSentReply": "Хабарлама жіберілді. Иесі жақын арада жауап береді.",
+    "messagePlaceholder": "Иесіне хабарлама жазыңыз...",
+    "send": "Жіберу",
+    "leaveReview": "Пікір қалдыру",
+    "reviewPlaceholder": "Паркинг туралы әсеріңізбен бөлісіңіз...",
+    "submitReview": "Пікірді жариялау",
+    "noReviews": "Әзірге пікір жоқ. Бірінші болыңыз!",
+    "newOwner": "Жаңа иесі",
+    "profile": {
+      "spots": "орын",
+      "completed": "аяқталған бронь",
+      "responseRate": "жауап береді",
+      "responseTime": "жауап уақыты",
+      "min": "мин",
+      "memberSince": "Бізбен бірге",
+      "verified": "Жеке басы расталған"
+    },
+    "sampleDate1": "2 апта бұрын",
+    "sampleDate2": "бір ай бұрын"
+  },
+
+  "spotDetails": {
+    "owner": "Иесі", "startTime": "Басталу", "duration": "Ұзақтығы",
+    "hours": "сағ", "total": "Барлығы", "book": "Брондау",
+    "description": "Сипаттама", "rules": "Ережелер", "perHour": "тг/сағ",
+    "notFound": "Орын табылмады", "backToHome": "Басты бетке"
+  },
+
+  "booking": {
+    "confirmation": {
+      "eyebrow": "Брондау расталды",
+      "title": "Дайын.",
+      "lede": "Иесіне хабарлама жіберілді. Кіру коды басталудан бір сағат бұрын келеді.",
+      "spot": "Орын",
+      "duration": "Ұзақтығы",
+      "total": "Сомасы",
+      "code": "Кіру коды",
+      "openMap": "Картадан ашу",
+      "myBookings": "Менің брондарым"
+    }
+  },
+
+  "bookingConfirmation": {
+    "title": "Төлем", "summary": "Брондау мәліметтері",
+    "paymentMethod": "Төлем тәсілі", "card": "Карта", "applePay": "Apple Pay",
+    "cardNumber": "Карта нөмірі", "expiry": "АА/ЖЖ", "cvc": "CVC",
+    "back": "Артқа", "confirm": "Төлеу", "processing": "Өңделуде...",
+    "successTitle": "Төлем сәтті!", "successSubtitle": "Брондау расталды",
+    "viewBookings": "Брондауларым",
+    "cardDetails": "Карта мәліметтері",
+    "demoNote": "Бұл демо. Тестілеу үшін кез келген карта нөмірін енгізіңіз.",
+    "away": "қашықтықта",
+    "secureNote": "Төлем деректеріңіз қорғалған және шифрланған"
+  },
+
+  "owner": {
+    "eyebrow": "Иесінің панелі · мамыр 2026",
+    "greeting": "Сәлеметсің бе, {{name}}.",
+    "sub": "Сенің {{count}} орның бар.",
+    "export": "Экспорт",
+    "addSpot": "Орын қосу",
+    "metric": { "revenue": "Табыс · ай", "bookings": "Брондар · ай", "occupancy": "Жүктеме", "rating": "Рейтинг" },
+    "chart": { "title": "Күн сайынғы табыс" },
+    "top": { "title": "Үздік орындар", "by": "табыс бойынша" },
+    "spots": { "title": "Орындар", "sortHint": "сұрыптау: жүктеме ↓" },
+    "col": { "price": "Бағасы", "occupancy": "Жүктеме", "month": "Ай", "active": "белсенді", "hidden": "жасырын" }
+  },
+
+  "ownerDashboard": {
+    "title": "Иесінің панелі", "monthlyEarnings": "Айлық табыс",
+    "yourSpots": "Сіздің орындарыңыз", "addSpot": "Орын қосу",
+    "edit": "Өңдеу", "viewBookings": "Брондаулар",
+    "recentBookings": "Соңғы брондаулар",
+    "active": "Белсенді", "paused": "Тоқтатылған", "perHour": "тг/сағ",
+    "upcomingBookings": "алдағы"
+  },
+
+  "addSpot": {
+    "eyebrow": "Паркинг беру",
+    "title": "Жаңа орын",
+    "section": { "address": "Мекенжай және координаттар", "price": "Бағасы", "description": "Сипаттама" },
+    "field": { "address": "Мекенжай", "lat": "Ендік", "lng": "Бойлық", "pricePerHour": "Сағаттық бағасы, ₸", "description": "Маңызды нені білу қажет", "type": "Паркинг түрі" },
+    "preview": "Карточканың алдын ала көрінісі",
+    "previewAddress": "Мекенжайды енгіз —",
+    "cancel": "Бас тарту",
+    "publish": "Жариялау",
+    "addressLabel": "Мекенжай",
+    "addressPlaceholder": "Мекенжайды енгізіңіз...",
+    "priceLabel": "Баға (тг/сағ)",
+    "pricePlaceholder": "500",
+    "availability": "Кесте",
+    "days": { "mon": "Дс", "tue": "Сс", "wed": "Ср", "thu": "Бс", "fri": "Жм", "sat": "Сб", "sun": "Жс" },
+    "photos": "Фотосуреттер",
+    "uploadPhoto": "Фото жүктеу",
+    "pricing": "Құны",
+    "availableDays": "Жұмыс күндері",
+    "startTime": "Жұмыс басталуы",
+    "endTime": "Жұмыс аяқталуы",
+    "mapPreview": "Картада алдын ала қарау",
+    "save": "Сақтау"
+  },
+
+  "bookings": {
+    "eyebrow": "Профиль",
+    "title": "Менің брондарым",
+    "completed": "аяқталған",
+    "upcoming": "алдағы",
+    "tab": { "upcoming": "Алдағы", "completed": "Аяқталған", "cancelled": "Бас тартылған" },
+    "status": { "confirmed": "Расталды", "completed": "Аяқталды", "cancelled": "Бас тартылды" },
+    "details": "Толығырақ",
+    "empty": "Бос. Орын тауып, брондап ал."
+  },
+
+  "bookingHistory": {
+    "title": "Брондауларым", "upcoming": "Алдағы", "past": "Өткен",
+    "cancel": "Бас тарту", "viewDetails": "Толығырақ",
+    "leaveReview": "Пікір қалдыру", "bookAgain": "Қайта брондау",
+    "emptyUpcoming": "Алдағы брондаулар жоқ",
+    "emptyUpcomingHint": "Паркинг орнын тауып, алғашқы броньды жасаңыз",
+    "emptyPast": "Өткен брондаулар жоқ",
+    "emptyPastHint": "Аяқталған және бас тартылған брондауларыңыз осында пайда болады",
+    "findParking": "Паркинг іздеу",
+    "status": { "confirmed": "Расталды", "completed": "Аяқталды", "cancelled": "Бас тартылды" }
+  }
+}

@@ -1,0 +1,14 @@
+# Добавить этот блок в общий Caddyfile reverse-proxy и перезагрузить Caddy.
+# Замените your-domain.example на нужный домен (значение домена в репозитории не хранится).
+
+your-domain.example {
+	encode zstd gzip
+
+	tls internal
+
+	reverse_proxy parkspace_frontend:80 {
+		header_up X-Forwarded-Proto {scheme}
+		header_up X-Real-IP {remote_host}
+		header_up Host {host}
+	}
+}
